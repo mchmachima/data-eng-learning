@@ -266,3 +266,18 @@
 - [L06 Examples of Bash Shell Features](IBM-Data-Engineering-Certificate/C06_Linux-Commands-and-Shell-Scripting/M03_Shell-Scripting/L06_Examples-of-Bash-Shell-Features.md)
 - [L07 Advanced Bash Scripting](IBM-Data-Engineering-Certificate/C06_Linux-Commands-and-Shell-Scripting/M03_Shell-Scripting/L07_Advanced-Bash-Scripting.md)
 - [L08 Scheduling Jobs using Cron](IBM-Data-Engineering-Certificate/C06_Linux-Commands-and-Shell-Scripting/M03_Shell-Scripting/L08_Scheduling-Jobs-using-Cron.md)
+
+---
+
+## C07 · Relational Database Administration (DBA)
+
+### M01 · Introduction to Database Management
+
+- **L01 · Overview of Database Management Tasks**
+  - [V01 A Day in the Life of a Database Administrator](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L01_Overview-of-Database-Management-Tasks/V01_A-Day-in-the-Life-of-a-Database-Administrator.md)
+  - [V02 Database Management Lifecycle](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L01_Overview-of-Database-Management-Tasks/V02_Database-Management-Lifecycle.md)
+  - [V03 Data Security, Ethical and Compliance Considerations](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L01_Overview-of-Database-Management-Tasks/V03_Data-Security-Ethical-and-Compliance-Considerations.md)
+- **L02 · Server Objects and Hierarchy**
+  - [V01 Database Objects](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L02_Server-Objects-and-Hierarchy/V01_Database-Objects.md)
+  - [V02 System Objects and Database Configuration](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L02_Server-Objects-and-Hierarchy/V02_System-Objects-and-Database-Configuration.md)
+  - [V03 Storage Engines in MySQL](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L02_Server-Objects-and-Hierarchy/V03_Storage-Engines-in-MySQL.md)
