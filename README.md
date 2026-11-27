@@ -5,7 +5,7 @@ A personal study repo for completing the **IBM Data Engineering Professional Cer
 ## Goal
 
 - Build job-market-ready data engineering skills using SSIS/SSAS background as a foundation, and land a new role.
-- Target completion of the IBM certificate: **Sep–Oct 2026**.
+- Target completion of the IBM certificate: **end of Dec 2026**.
 - Next up after the certificate: *Mastering Azure Databricks for Data Engineers*.
 
 ## Structure
@@ -26,7 +26,9 @@ data_engineer_learning/
     ├── C03_Python-Project-for-Data-Engineer/
     ├── C04_RDBMS/
     ├── C05_Databases-and-SQL-with-Python/
-    └── C06_Linux-Commands-and-Shell-Scripting/
+    ├── C06_Linux-Commands-and-Shell-Scripting/
+    ├── C07_Relational-Database-Administration/
+    └── C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/
 ```
 
 Each course folder is broken down as `C<NN>_<Course-Name>/M<NN>_<Module-Name>/L<NN>_<Lesson-Name>/V<NN>_<Video-Title>.md`, mirroring Coursera's Course → Module → Lesson → Video hierarchy. Lessons with only one video skip the lesson folder and video split (see `CLAUDE.md` for full naming rules).

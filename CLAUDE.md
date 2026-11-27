@@ -1,7 +1,7 @@
 # Data Engineering Learner — Claude Code Instructions
 
 A personal study assistant for completing the IBM Data Engineering Professional Certificate
-(Coursera) by Sep–Oct 2026, then transitioning into the Mastering Azure Databricks for Data
+(Coursera) by end of Dec 2026, then transitioning into the Mastering Azure Databricks for Data
 Engineers specialization.
 
 ---
@@ -11,8 +11,8 @@ Engineers specialization.
 - **Current role**: Data Engineer using SSIS, SSAS, Python, SQL, Prefect
 - **Goal**: Build strong, job-market-ready data engineering skills and find a new role
 - **Primary course**: IBM Data Engineering Professional Certificate (Coursera)
-  - Currently on **Course 2**
-  - Target completion: **Sep–Oct 2026** (~3–4 months from June 2026)
+  - Currently on **Course 8** (Courses 7 and 9 are partly done and paused)
+  - Target completion: **end of Dec 2026** (hard deadline Dec 31)
 - **Next course** (after IBM cert + job search prep): Mastering Azure Databricks for Data Engineers
 - **Focus**: Pure course content — do not relate to existing tools unless the user asks
 
@@ -215,10 +215,13 @@ data_engineer_learning/                       ← repo root
 | 6   | Hands-on Introduction to Linux Commands and Shell Scripting | 1          |
 | 7   | Relational Database Administration (DBA)                    | 1–2        |
 | 8   | ETL and Data Pipelines with Shell, Airflow and Kafka        | 2          |
-| 9   | Getting Started with Data Warehousing and BI Analytics      | 1–2        |
-| 10  | Introduction to NoSQL Databases                             | 1–2        |
-| 11  | Introduction to Big Data with Spark and Hadoop              | 2          |
-| 12  | Machine Learning with Apache Spark                          | 1–2        |
-| 13  | Data Engineering Capstone Project                           | 2–3        |
+| 9   | Data Warehouse Fundamentals                                 | 0.5–1      |
+| 10  | BI Dashboards with IBM Cognos Analytics and Google Looker   | 0.5        |
+| 11  | Introduction to NoSQL Databases                             | 0.5–1      |
+| 12  | Introduction to Big Data with Spark and Hadoop              | 1–2        |
+| 13  | Machine Learning with Apache Spark                          | 0.5–1      |
+| 14  | Data Engineering Capstone Project                           | 1.5–3      |
+| 15  | Generative AI: Elevate your Data Engineering Career         | 0.25       |
+| 16  | Data Engineering Career Guide and Interview Preparation     | 0.25       |
 
-Total estimated: ~18–22 weeks at relaxed pace, **16 weeks at steady pace** (fits Sep–Oct target).
+The certificate has **16 courses**. Remaining work from Nov 1 is ~6.5 course-weeks at these estimates across ~8.7 weeks to Dec 31 (see `Study-Plan.md`). Past courses ran well over estimate, so flag deadline risk early.
