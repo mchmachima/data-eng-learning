@@ -281,3 +281,27 @@
   - [V01 Database Objects](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L02_Server-Objects-and-Hierarchy/V01_Database-Objects.md)
   - [V02 System Objects and Database Configuration](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L02_Server-Objects-and-Hierarchy/V02_System-Objects-and-Database-Configuration.md)
   - [V03 Storage Engines in MySQL](IBM-Data-Engineering-Certificate/C07_Relational-Database-Administration/M01_Introduction-to-Database-Management/L02_Server-Objects-and-Hierarchy/V03_Storage-Engines-in-MySQL.md)
+
+---
+
+## C08 · ETL and Data Pipelines with Shell, Airflow and Kafka
+
+### M01 · Data Processing Techniques
+
+- [L01 ETL Fundamentals](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M01_Data-Processing-Techniques/L01_ETL-Fundamentals.md)
+- [L02 ELT Basics](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M01_Data-Processing-Techniques/L02_ELT-Basics.md)
+- [L03 Comparing ETL and ELT](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M01_Data-Processing-Techniques/L03_Comparing-ETL-and-ELT.md)
+- [L04 Data Extraction Techniques](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M01_Data-Processing-Techniques/L04_Data-Extraction-Techniques.md)
+- [L05 Introduction to Data Transformation Techniques](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M01_Data-Processing-Techniques/L05_Introduction-to-Data-Transformation-Techniques.md)
+- [L06 Data Loading Techniques](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M01_Data-Processing-Techniques/L06_Data-Loading-Techniques.md)
+
+### M02 · ETL and Data Pipelines: Tools and Techniques
+
+- **L01 · ETL Using Shell Script**
+  - [V01 ETL Techniques](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M02_ETL-and-Data-Pipelines-Tools-and-Techniques/L01_ETL-Using-Shell-Script/V01_ETL-Techniques.md)
+  - [V02 ETL Using Shell Scripting](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M02_ETL-and-Data-Pipelines-Tools-and-Techniques/L01_ETL-Using-Shell-Script/V02_ETL-Using-Shell-Scripting.md)
+- **L02 · An Introduction to Data Pipelines**
+  - [V01 Introduction to Data Pipelines](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M02_ETL-and-Data-Pipelines-Tools-and-Techniques/L02_An-Introduction-to-Data-Pipelines/V01_Introduction-to-Data-Pipelines.md)
+  - [V02 Key Data Pipeline Processes](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M02_ETL-and-Data-Pipelines-Tools-and-Techniques/L02_An-Introduction-to-Data-Pipelines/V02_Key-Data-Pipeline-Processes.md)
+  - [V03 Batch vs Streaming Data](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M02_ETL-and-Data-Pipelines-Tools-and-Techniques/L02_An-Introduction-to-Data-Pipelines/V03_Batch-vs-Streaming-Data.md)
+  - [V04 Data Pipeline Tools and Technologies](IBM-Data-Engineering-Certificate/C08_ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka/M02_ETL-and-Data-Pipelines-Tools-and-Techniques/L02_An-Introduction-to-Data-Pipelines/V04_Data-Pipeline-Tools-and-Technologies.md)
