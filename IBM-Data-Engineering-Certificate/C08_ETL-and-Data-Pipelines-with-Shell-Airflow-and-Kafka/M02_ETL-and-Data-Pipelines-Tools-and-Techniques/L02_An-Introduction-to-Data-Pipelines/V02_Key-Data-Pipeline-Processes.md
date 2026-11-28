@@ -137,4 +137,4 @@ flowchart LR
 
 ## 🔗 Resources
 
-- *(ไม่มีลิงก์หรือเอกสารอ้างอิงเพิ่มเติมถูกกล่าวถึงในวิดีโอนี้)*
+- [What is Data Integrity? | IBM](https://www.ibm.com/think/topics/data-integrity) — อธิบายความหมายของ data integrity (ความถูกต้อง ครบถ้วน และสอดคล้องกันของข้อมูลตลอด lifecycle) ประเภท 5 แบบ (entity, physical, referential, domain, user-defined) ความต่างจาก data quality และ data security ภัยคุกคามที่พบบ่อย และ best practice ในการรักษา integrity
