@@ -92,14 +92,23 @@ flowchart LR
 
 ## Use Cases
 
-| Batch pipeline | Streaming pipeline |
-| --- | --- |
-| periodic data backup และ transaction history loading | ดูหนัง ฟังเพลง หรือ podcast |
-| ประมวลผลคำสั่งซื้อและ billing | social media feed และ sentiment analysis |
-| data modeling บนข้อมูลที่เปลี่ยนช้า | fraud detection |
-| sales forecasting ระยะกลาง–ยาว และ weather forecasting | user behavior analysis และ targeted advertising |
-| วิเคราะห์ข้อมูลในอดีต | ซื้อขายหุ้น (stock market trading) |
-| ประมวลผลภาพวินิจฉัยทางการแพทย์ | real-time product pricing และ recommender system |
+### Batch Pipeline Use Cases
+
+- periodic data backup และ transaction history loading
+- ประมวลผลคำสั่งซื้อและ billing
+- data modeling บนข้อมูลที่เปลี่ยนช้า
+- sales forecasting ระยะกลาง–ยาว และ weather forecasting
+- วิเคราะห์ข้อมูลในอดีต
+- ประมวลผลภาพวินิจฉัยทางการแพทย์
+
+### Streaming Pipeline Use Cases
+
+- ดูหนัง ฟังเพลง หรือ podcast
+- social media feed และ sentiment analysis
+- fraud detection
+- user behavior analysis และ targeted advertising
+- ซื้อขายหุ้น (stock market trading)
+- real-time product pricing และ recommender system
 
 use case แบบ streaming กำลังเพิ่มขึ้นอย่างต่อเนื่อง
 
