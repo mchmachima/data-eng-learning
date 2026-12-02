@@ -71,7 +71,7 @@ Python ร่วมกับ library Pandas เป็นสภาพแวดล
 
 | เครื่องมือ | รองรับ | จุดเด่น |
 | --- | --- | --- |
-| AWS Glue | ETL (fully managed service) | crawl แหล่งข้อมูลเพื่อค้นหา format และแนะนำ schema สร้างและรัน ETL job ผ่าน AWS console ได้เร็ว |
+| AWS Glue | ETL (fully managed service) | สแกน (crawl) แหล่งข้อมูลเพื่อค้นหา format และแนะนำ schema สร้างและรัน ETL job ผ่าน AWS console ได้เร็ว |
 | Panoply | ELT | เชื่อมต่อและ integrate ข้อมูลโดยไม่ต้องเขียนโค้ด มี SQL สร้าง view ของข้อมูล เชื่อมกับ BI tool เช่น Tableau และ Power BI |
 | Alteryx | ETL/ELT | self-service data analytics platform มีหลายผลิตภัณฑ์ drag-and-drop ETL ในตัว ไม่ต้องรู้ SQL หรือเขียนโปรแกรม |
 | IBM InfoSphere DataStage | ETL และ ELT | ส่วน data integration ของ IBM InfoSphere Information Server มี drag-and-drop framework ใช้ parallel processing และ enterprise connectivity จึง scale ได้ |
