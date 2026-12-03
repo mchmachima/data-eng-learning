@@ -147,8 +147,6 @@ Triggered when the user pastes cheat-sheet-style reference content — topic/syn
 - `chore: reorganize module folders under C02`
 - `fix(C02-M02): correct filename typo in Tuples note`
 
-- End every Claude-authored commit message with the required trailer:
-  `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`
 - Stage only the files relevant to the change; do not blanket `git add .` unless the user asks.
 
 ---
